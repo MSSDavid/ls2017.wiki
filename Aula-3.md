@@ -10,3 +10,5 @@
 ##4. 
     tail -f <arquivo>
 
+### for a in 'find . -name "*.txt"'; do wc -l $a; done | sort -r
+
