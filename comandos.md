@@ -1,4 +1,4 @@
-#Aula 3
+# Aula 3
 
 ## A.
     cat -n <arquivo>
@@ -9,7 +9,7 @@
 ## D. 
     grep "main" *.java
 
-#AS 3
+# AS 3
 
 ## I.
 Muitos programas lêem entrada do usuário uma linha de cada vez.  A biblioteca history é capaz de manter o controle dessas linhas, associar dados arbitrários a cada linha e utilizar informações de linhas anteriores na composição de novos comandos.
