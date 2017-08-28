@@ -1,14 +1,15 @@
 #Aula 3
 
-##1.
+##A.
     cat -n <arquivo>
-##2. 
-    wc -l *.java | sort -rn
-##3. 
-
+##B. 
+    for a in 'find . -name "*.java"'; do wc -l $a; done | sort -r
+##C. 
     ls *Test.txt | wc -l
 ##4. 
     tail -f <arquivo>
+##5.
+    grep "main" *.java
+    
 
-### for a in 'find . -name "*.txt"'; do wc -l $a; done | sort -r
 
