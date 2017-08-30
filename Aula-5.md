@@ -18,11 +18,17 @@
 É um projeto de código aberto para a criação de contêneres que roam softwares de recursos compartilhados, ao oferecer uma camada adicional de abstração e virtualização de sistemas operacionais. O desenvolvedor pode agregar seu software e ter menos perdas de desempenho. 
 
 ### Azure Log Analytics
-
+É um servico que monitora ambientes na nuvem e ambientes locais a fim de manter a disponibilidade e o desempenho. Ele coleta dados de várias fontes e pode ser acessado pelo navegador. 
 
 ### Infrakit 
+É uma ferramenta para gerenciamento de infraestrutura com ênfase em infraestruturas imutáveis e divide os processos de automação em componentes pequenos e conectáveis. 
+
 ### REX-ray
+Oferece um mecanismo de orquestração de armazenamento de fornecedores. Seu principal objetivo é fornecer armazenamento persistente para Docker, Kubernetes e Mesos. 
+
 ### Firebase
+
+
 ### Azure Functions 
 ### Ubuntu (server)
 ### VMWare
