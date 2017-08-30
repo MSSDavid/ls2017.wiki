@@ -4,7 +4,7 @@
 
 ## B
 
-2
+3
 
 ## C
 
@@ -39,5 +39,33 @@ Firebase é uma plataforma de desenvolvimento de aplicação web e mobile do Goo
 É um sistema operacional para máquinas virtuais da VMWare. Útil quando se precisa executar vários ambientes para testar uma aplicação. 
 
 ## D
+
+### App Definition & Development
+#### Database & Data Warehouse 
+#### Streaming
+#### SCM 
+#### Registry Services 
+#### Application Definition
+
+### Orchestration & Management
+#### Scheduling & Orchestration
+#### Coordination & Service Discovery
+#### Service Management 
+
+### Runtime
+#### Cloud-Native Storage 
+#### Container Runtime
+
+### Provisioning 
+
+### Public Cloud
+
+### Platforms 
+
+### Observability & Analysis
+
+### 
+
+
 
 ## E
