@@ -55,17 +55,25 @@ Firebase é uma plataforma de desenvolvimento de aplicação web e mobile do Goo
 ### Runtime
 #### Cloud-Native Storage 
 #### Container Runtime
+#### Cloud-Native Network
 
 ### Provisioning 
+#### Bare MEtal
+#### Infr. Automation
+#### Host Management / Tooling
+#### CI/CD
+#### CI/CD Security
 
 ### Public Cloud
 
 ### Platforms 
+#### PaaS / Container Service
+#### Serverless/Event-based
 
 ### Observability & Analysis
+#### Monitoring 
+#### Logging 
+#### Tracing 
 
 ### 
-
-
-
 ## E
