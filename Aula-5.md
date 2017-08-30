@@ -27,11 +27,16 @@
 Oferece um mecanismo de orquestração de armazenamento de fornecedores. Seu principal objetivo é fornecer armazenamento persistente para Docker, Kubernetes e Mesos. 
 
 ### Firebase
-
+Firebase é uma plataforma de desenvolvimento de aplicação web e mobile do Google.
 
 ### Azure Functions 
-### Ubuntu (server)
+É um serviço sem servidor que permite a execução de código por demanda sem a necessidade de provisionar ou gerenciar explicitamente uma infraestrutura. 
+
+### Ubuntu Cloud
+É uma plataforma que pode ser instalar nos próprios servidores e cria um ambiente em computação por nuvem pública como Amazon, OpenStack...
+
 ### VMWare
+É um sistema operacional para máquinas virtuais da VMWare. Útil quando se precisa executar vários ambientes para testar uma aplicação. 
 
 ## D
 
