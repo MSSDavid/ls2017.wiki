@@ -132,9 +132,9 @@ Travis
 notary
 
 ### Public Cloud
-### Platforms 
 Azure
 
+### Platforms 
 #### PaaS / Container Service
 Docker
 
@@ -150,3 +150,9 @@ fluentd
 
 #### Tracing 
 JAEGER
+
+## Atividade Supervisionada
+
+Como um futuro bacharel em Engenharia de Software, sinto que necessito aprender mais sobre ferramentas das quais eu nunca nem tinha ouvido falar como REX-Ray e outras das quais eu já tinha ouvido falar mas não sabia quais eram seus propósitos como Firebase. Conhecer pelo menos um pouco de cada software de cada categoria pode me ajudar no mercado de trabalho. 
+
+Muitas plataformas educacionais e e-books gratuitos estão disponíveis para melhor conhecimento destas plataformas, por exemplo no Microsoft Virtual Academy é possível ter aulas e planos de aprendizado sobre alguns produtos apresentados da Microsoft como Azure e SQL Server. 
