@@ -38,7 +38,7 @@ Firebase é uma plataforma de desenvolvimento de aplicação web e mobile do Goo
 ### VMWare
 É um sistema operacional para máquinas virtuais da VMWare. Útil quando se precisa executar vários ambientes para testar uma aplicação. 
 
-## D
+## D + E
 
 ### App Definition & Development
 #### Database & Data Warehouse 
@@ -74,6 +74,79 @@ Firebase é uma plataforma de desenvolvimento de aplicação web e mobile do Goo
 #### Monitoring 
 #### Logging 
 #### Tracing 
+ 
+## F
 
-### 
-## E
+### App Definition & Development
+
+#### Database & Data Warehouse 
+MS SQL Server
+
+#### Streaming
+Flink
+#### SCM 
+GitHub
+
+#### Registry Services 
+Azure Registry
+
+#### Application Definition
+Docker Compose
+
+### Orchestration & Management
+
+#### Scheduling & Orchestration
+Docker Swarm
+
+#### Coordination & Service Discovery
+Netflix OSS Eureka
+
+#### Service Management 
+Netflix Ribbon
+
+### Runtime
+
+#### Cloud-Native Storage 
+REX-Ray
+
+#### Container Runtime
+container D
+
+#### Cloud-Native Network
+Trireme
+
+### Provisioning 
+#### Bare Metal
+MAAS
+
+#### Infr. Automation
+Infrakit
+
+#### Host Management / Tooling
+Ansible
+
+#### CI/CD
+Travis
+
+#### CI/CD Security
+notary
+
+### Public Cloud
+### Platforms 
+Azure
+
+#### PaaS / Container Service
+ubuntu
+
+#### Serverless/Event-based
+Azure Functions
+
+### Observability & Analysis
+#### Monitoring
+Azure Log Analytics
+
+#### Logging 
+fluentd
+
+#### Tracing 
+JAEGER
