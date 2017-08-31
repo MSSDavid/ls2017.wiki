@@ -136,7 +136,7 @@ notary
 Azure
 
 #### PaaS / Container Service
-ubuntu
+Docker
 
 #### Serverless/Event-based
 Azure Functions
