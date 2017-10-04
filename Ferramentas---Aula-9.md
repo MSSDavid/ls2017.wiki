@@ -14,3 +14,4 @@ Spotbugs (um fork do FindBugs) é um programa que utiliza análises estáticas p
 
 ## Security Bugs
 
+É uma ferramenta para auditar a segurança de aplicações web Java. consegue detectar 121 tipos diferentes de vulnerabilidades, suporta frameworks populares e pode ser integrado a IDEs como IntelliJ, NetBeans... Oferece integração contínua e é um projeto de código aberto. 
